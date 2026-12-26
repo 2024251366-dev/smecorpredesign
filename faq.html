@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Frequently asked questions about SME Corp Malaysia." />
+  <title>FAQ | SME Corp. Malaysia (Student Project)</title>
+  </head>
+<link rel="stylesheet" href="style.css" />
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="nav-container">
+      <a class="logo" href="index.html">
+        <img src="smecorp.png" alt="SME Corp. Malaysia" />
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">&#9776;</button>
+      <nav id="mainNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html" aria-current="page">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <p class="eyebrow">HELP &amp; INFORMATION</p>
+    <h1>Frequently Asked Questions</h1>
+    <p>Find useful answers and information about SME Corp. Malaysia.</p>
+  </section>
+
+  <main id="main">
+    <div class="faq-intro">
+      <p class="eyebrow">QUICK ANSWERS</p>
+      <h2>How Can We Help?</h2>
+      <p>Search or browse the questions below to learn more about SME Corp. Malaysia and its services.</p>
+    </div>
+
+    <div class="toolbar">
+      <input id="faqSearch" type="search" placeholder="Search FAQ keywords (e.g. manufacturing, agent, RM50)..." aria-label="Search FAQ" />
+    </div>
+
+    <div class="faq-content">
+      <div class="faq-list" id="faqList">
+        <details class="faq-item" open>
+          <summary>
+            <span class="faq-number">01</span>
+            <span class="faq-question">What does SME Corp. Malaysia do?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>SME Corp. Malaysia coordinates SME development programmes and provides business information and advice to support small and medium enterprises.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-number">02</span>
+            <span class="faq-question">How is an SME defined?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>The definition of an SME depends on its business sector. The criteria are:</p>
+            <div class="faq-definition-grid">
+              <div class="faq-definition-card">
+                <h3>Manufacturing</h3>
+                <p>Sales turnover of up to <strong>RM50 million</strong> OR up to <strong>200 full-time employees</strong>.</p>
+              </div>
+              <div class="faq-definition-card">
+                <h3>Services &amp; Other Sectors</h3>
+                <p>Sales turnover of up to <strong>RM20 million</strong> OR up to <strong>75 full-time employees</strong>.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-number">03</span>
+            <span class="faq-question">What are manufacturing-related services?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Manufacturing-related services are services that support manufacturing activities. Examples include:</p>
+            <ul class="faq-example-list">
+              <li>Calibration</li>
+              <li>Electroplating</li>
+              <li>Machining</li>
+              <li>Heat treatment</li>
+              <li>Maintenance of factory machinery</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-number">04</span>
+            <span class="faq-question">Has SME Corp. Malaysia appointed any agents?</span>
+            <span class="faq-toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>No. SME Corp. Malaysia states that it has never appointed any agents to act on its behalf.</p>
+          </div>
+        </details>
+
+        <div id="faqEmpty" class="empty-state" style="display:none;">No FAQ matched your search keyword.</div>
+      </div>
+
+      <aside class="faq-side-note">
+        <div class="faq-side-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 17h.01M9.1 9a3 3 0 1 1 5.3 1.9c-1.2 1-2.4 1.5-2.4 3.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+          </svg>
+        </div>
+        <p class="eyebrow">NEED MORE HELP?</p>
+        <h3>Still Have Questions?</h3>
+        <p>If you need further information, visit our Contact Us page for the available contact details.</p>
+        <a href="contact.html" class="primary-button">
+          Contact Us <span aria-hidden="true">&rarr;</span>
+        </a>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>Student project for IMD318. This is not the official SME Corp. Malaysia website.</p>
+    <p><a href="https://smecorp.gov.my" target="_blank" rel="noopener">Visit the official SME Corp. Malaysia website</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const btn = document.getElementById('menuBtn');
+      const nav = document.getElementById('mainNav');
+      if (btn && nav) {
+        btn.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open);
+        });
+      }
+    });
+
+    const fSearch = document.getElementById('faqSearch');
+    const fItems = document.querySelectorAll('#faqList .faq-item');
+    const fEmpty = document.getElementById('faqEmpty');
+    fSearch.addEventListener('input', () => {
+      const q = fSearch.value.trim().toLowerCase();
+      let visible = 0;
+      fItems.forEach(item => {
+        const show = item.textContent.toLowerCase().includes(q);
+        item.style.display = show ? 'block' : 'none';
+        if (show) { visible++; if (q) item.open = true; }
+      });
+      fEmpty.style.display = visible === 0 ? 'block' : 'none';
+    });
+  </script>
+</body>
+</html>
