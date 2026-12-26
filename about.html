@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | SME Corp. Malaysia</title>
+  <link rel="stylesheet" href="style.css" />
+  </head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="nav-container">
+      <a class="logo" href="index.html">
+        <img src="smecorp.png" alt="SME Corp. Malaysia" />
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">&#9776;</button>
+      <nav id="mainNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-banner">
+    <p class="eyebrow">CORPORATE PROFILE</p>
+    <h1>About SME Corp. Malaysia</h1>
+    <p>The central coordinating agency dedicated to driving competitive, resilient, and innovative MSMEs.</p>
+  </section>
+  <main id="main">
+    <div class="grid-2">
+      <article class="card">
+        <h2>Our Vision</h2>
+        <p>To be the premier agency in developing resilient, innovative, and globally competitive Micro, Small, and Medium Enterprises (MSMEs) contributing to Malaysia's sustainable economic growth.</p>
+      </article>
+      <article class="card">
+        <h2>Our Mission</h2>
+        <p>To formulate overall policies and strategies for MSMEs and coordinate the implementation of development programmes across ministries and agencies through strategic partnerships.</p>
+      </article>
+    </div>
+    <h2 style="margin-bottom:1rem; color:var(--bg-navy);">Key Milestones</h2>
+    <table>
+      <thead><tr><th>Year</th><th>Milestone</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1996</strong></td><td>Established as the Small and Medium Industries Development Corporation (SMIDEC).</td></tr>
+        <tr><td><strong>2009</strong></td><td>Transformed into SME Corporation Malaysia (SME Corp. Malaysia), acting as the central coordinating agency.</td></tr>
+        <tr><td><strong>2020–2026</strong></td><td>Accelerated digitalisation, ESG adoption, and regional market access programmes for Malaysian MSMEs.</td></tr>
+      </tbody>
+    </table>
+  </main>
+  <footer>
+    <p>Student project for IMD318. This is not the official SME Corp. Malaysia website.</p>
+    <p><a href="https://smecorp.gov.my" target="_blank" rel="noopener">Visit the official SME Corp. Malaysia website</a></p>
+  </footer>
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('mainNav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  }
+});
+</script>
+</body>
+</html>
