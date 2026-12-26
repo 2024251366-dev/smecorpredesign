@@ -8,7 +8,7 @@ This corporate website project was developed as a group assignment for **IMD318 
 
 ## Live Website
 
-- **GitHub Pages URL:** `https://<username>.github.io/<repository-name>/` *(Replace with the actual link after deployment.)*
+- **GitHub Pages URL:** `https://2024251366-dev.github.io/smecorpredesign/group 4`
 
 ---
 
