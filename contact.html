@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact information and enquiry form for SME Corp Malaysia." />
+  <title>Contact | SME Corp. Malaysia (Student Project)</title>
+  </head>
+<link rel="stylesheet" href="style.css" />
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="nav-container">
+      <a class="logo" href="index.html">
+        <img src="smecorp.png" alt="SME Corp. Malaysia" />
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">&#9776;</button>
+      <nav id="mainNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h1>Contact Us</h1>
+    <p>Have a question or need assistance? Get in touch with SME Corporation Malaysia.</p>
+  </section>
+
+  <main id="main">
+    <div class="grid contact">
+      <section class="card">
+        <h2>Contact details</h2>
+        <article>
+          <h3>Office address</h3>
+          <address>
+            Level 41, Menara AIA Cap Square,<br />
+            No 10, Jalan Munshi Abdullah,<br />
+            50100 Kuala Lumpur, Malaysia
+          </address>
+
+          <h3>Info line</h3>
+          <p><a href="tel:+60392130077">03-9213 0077</a></p>
+
+          <h3>Fax</h3>
+          <p>03-2775 6001</p>
+
+          <h3>Email</h3>
+          <p><a href="mailto:info@smecorp.gov.my">info@smecorp.gov.my</a></p>
+        </article>
+
+        <div class="highlight">
+          <h3>Office hours</h3>
+          <p>Monday to Friday: 9.00 AM to 5.00 PM<br />Saturday and Sunday: Closed</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Submit an enquiry</h2>
+        <p class="form-note">Fields marked * are required. This is a demo form, so messages are not sent.</p>
+
+        <form id="enquiry">
+          <label for="name">Full name *</label>
+          <input id="name" name="name" autocomplete="name" required placeholder="e.g. Ahmad Daniel" />
+
+          <label for="email">Email address *</label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="e.g. ahmad@company.com" />
+
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. 012-345 6789" />
+
+          <label for="subject">Subject *</label>
+          <input id="subject" name="subject" required placeholder="e.g. Grant Eligibility Enquiry" />
+
+          <label for="message">Your message *</label>
+          <textarea id="message" name="message" rows="6" required placeholder="Write your message here..."></textarea>
+
+          <button type="submit">Check enquiry</button>
+          <p id="status" role="status"></p>
+        </form>
+
+        <noscript><p>Turn on JavaScript to try the form check.</p></noscript>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Student project for IMD318. This is not the official SME Corp. Malaysia website.</p>
+    <p><a href="https://smecorp.gov.my" target="_blank" rel="noopener">Visit the official SME Corp. Malaysia website</a></p>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const btn = document.getElementById("menuBtn");
+      const nav = document.getElementById("mainNav");
+      if (btn && nav) {
+        btn.addEventListener("click", () => {
+          const open = nav.classList.toggle("open");
+          btn.setAttribute("aria-expanded", open);
+        });
+      }
+    });
+
+    const form = document.getElementById("enquiry");
+    const status = document.getElementById("status");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (form.checkValidity()) {
+        const name = document.getElementById("name").value.trim();
+        status.className = "ok";
+        status.textContent = `Thank you, ${name}. Your enquiry passed client-side validation (demo mode: no message was sent).`;
+      }
+    });
+  </script>
+</body>
+</html>
