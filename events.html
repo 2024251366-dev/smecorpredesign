@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events & Programmes | SME Corp. Malaysia</title>
+  </head>
+<link rel="stylesheet" href="style.css" />
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="logo" href="index.html">
+        <img src="smecorp.png" alt="SME Corp. Malaysia" />
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">&#9776;</button>
+      <nav id="mainNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-banner">
+    <p class="eyebrow">CONNECT &bull; LEARN &bull; GROW</p>
+    <h1>Events &amp; Programmes</h1>
+    <p>Filter upcoming 2027 events by month or event type.</p>
+  </section>
+  <main id="main">
+    <div class="toolbar">
+      <div class="toolbar-row">
+        <div class="filter-pills" id="monthPills">
+          <button class="pill active" data-month="All">All Months</button>
+          <button class="pill" data-month="JAN">January 2027</button>
+          <button class="pill" data-month="FEB">February 2027</button>
+        </div>
+        <select id="eventCat" aria-label="Filter by event category">
+          <option value="All">All Categories</option>
+          <option value="Graduation Ceremony">Graduation Ceremony</option>
+          <option value="Business Networking">Business Networking</option>
+          <option value="Official Ceremony">Official Ceremony</option>
+        </select>
+      </div>
+    </div>
+    <div class="grid-3" id="eventGrid">
+      <article class="event-card" data-month="JAN" data-cat="Graduation Ceremony">
+        <div class="event-top"><div class="event-date"><span>JAN 2027</span><strong>18</strong></div><span class="event-status">UPCOMING</span></div>
+        <div class="event-body">
+          <span class="badge">Graduation Ceremony</span>
+          <h3>Majlis Graduasi PRESTIGE 2.0: NextLevel CEO</h3>
+          <p>Monday &bull; 8.00 AM</p>
+          <a href="contact.html" class="btn">Enquire &rarr;</a>
+        </div>
+      </article>
+      <article class="event-card" data-month="JAN" data-cat="Business Networking">
+        <div class="event-top"><div class="event-date"><span>JAN 2027</span><strong>26</strong></div><span class="event-status">UPCOMING</span></div>
+        <div class="event-body">
+          <span class="badge">Business Networking</span>
+          <h3>Program PKSlestari Connect: LinkUp, ScaleUp</h3>
+          <div class="theme-box"><strong>Theme:</strong> Green Procurement for Sustainable Business Growth</div>
+          <p>Tuesday &bull; 8.00 AM</p>
+          <a href="contact.html" class="btn">Enquire &rarr;</a>
+        </div>
+      </article>
+      <article class="event-card" data-month="FEB" data-cat="Official Ceremony">
+        <div class="event-top"><div class="event-date"><span>FEB 2027</span><strong>03</strong></div><span class="event-status">UPCOMING</span></div>
+        <div class="event-body">
+          <span class="badge">Official Ceremony</span>
+          <h3>Majlis Menandatangani MoA Kerjasama Pembangunan PMKS melalui SCORE @ MyBPI</h3>
+          <p>Wednesday &bull; 8.00 AM – 5.00 PM</p>
+          <a href="contact.html" class="btn">Enquire &rarr;</a>
+        </div>
+      </article>
+    </div>
+    <div id="evEmpty" class="empty-state" style="display:none;">No events found for the selected filter.</div>
+  </main>
+  <footer>
+    <p>Student project for IMD318. This is not the official SME Corp. Malaysia website.</p>
+    <p><a href="https://smecorp.gov.my" target="_blank" rel="noopener">Visit the official SME Corp. Malaysia website</a></p>
+  </footer>
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('mainNav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  }
+});
+
+const mPills = document.querySelectorAll('#monthPills .pill');
+const eCat = document.getElementById('eventCat');
+const eCards = document.querySelectorAll('#eventGrid .event-card');
+const evEmpty = document.getElementById('evEmpty');
+let activeMonth = 'All';
+
+function updateEvents() {
+  const cat = eCat.value;
+  let visible = 0;
+  eCards.forEach(card => {
+    const show = (activeMonth === 'All' || card.dataset.month === activeMonth) &&
+                 (cat === 'All' || card.dataset.cat === cat);
+    card.style.display = show ? 'flex' : 'none';
+    if (show) visible++;
+  });
+  evEmpty.style.display = visible === 0 ? 'block' : 'none';
+}
+
+mPills.forEach(p => p.addEventListener('click', () => {
+  mPills.forEach(b => b.classList.remove('active'));
+  p.classList.add('active');
+  activeMonth = p.dataset.month;
+  updateEvents();
+}));
+eCat.addEventListener('change', updateEvents);
+</script>
+</body>
+</html>
