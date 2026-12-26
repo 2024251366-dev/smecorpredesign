@@ -16,10 +16,10 @@ This corporate website project was developed as a group assignment for **IMD318 
 
 | Group Member | Student ID | Main Responsibilities |
 | :--- | :--- | :--- |
-| [SITI MARINI BINTI JAAFFAR] | [2024251366] | Development of `index.html`, `about.html`, and overall design coordination |
-| [NURUL IMAN IRDIANA BINTI ROZI] | [2024246924] | Development of `contact.html`,`faq.html`, `news.html  |
-| [NUR ALYAA MAISARAH BINTI ABDUL ROHNI] | [2024421428] | Development of  `events.html`, `programmes.html`  and programmes search/filtering functions |
-| [NURUL FAUZANA BINTI ANUAR] | [2024246882] | Development of documentation |
+| SITI MARINI BINTI JAAFFAR | 2024251366 | Development of `index.html`, `about.html`, and overall design coordination |
+| NURUL IMAN IRDIANA BINTI ROZI | 2024246924 | Development of `contact.html`,`faq.html`, `news.html  |
+| NUR ALYAA MAISARAH BINTI ABDUL ROHNI | 2024421428 | Development of  `events.html`, `programmes.html`  and programmes search/filtering functions |
+| NURUL FAUZANA BINTI ANUAR | 2024246882 | Development of documentation |
 
 ---
 
