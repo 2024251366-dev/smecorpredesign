@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | SME Corp. Malaysia</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="nav-container">
+      <a class="logo" href="index.html">
+        <img src="smecorp.png" alt="SME Corp. Malaysia" />
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">&#9776;</button>
+      <nav id="mainNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html">Programme</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="home-main">
+    <section class="hero">
+      <span class="tag-hero">Central Coordinating Agency for MSMEs</span>
+      <h1>Empowering Malaysian <span>MSMEs</span> for Global Growth</h1>
+      <p>Connecting entrepreneurs with strategic funding, digitalisation programmes, ESG readiness, and advisory services nationwide.</p>
+      <div class="hero-actions">
+        <a href="programmes.html" class="btn btn-primary">Explore Programmes &rarr;</a>
+        <a href="about.html" class="btn btn-outline">About Us</a>
+      </div>
+    </section>
+    <div class="stats-strip">
+      <div class="stats-grid">
+        <div class="stat-item"><h3>1.1M+</h3><p>Registered MSMEs</p></div>
+        <div class="stat-item"><h3>39.1%</h3><p>Contribution to GDP</p></div>
+        <div class="stat-item"><h3>150+</h3><p>Development Programmes</p></div>
+        <div class="stat-item"><h3>14</h3><p>State Offices Nationwide</p></div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>Student project for IMD318. This is not the official SME Corp. Malaysia website.</p>
+    <p><a href="https://smecorp.gov.my" target="_blank" rel="noopener">Visit the official SME Corp. Malaysia website</a></p>
+  </footer>
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('mainNav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  }
+});
+</script>
+</body>
+</html>
