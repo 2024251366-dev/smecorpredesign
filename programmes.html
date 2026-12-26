@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programmes & Services | SME Corp. Malaysia</title>
+ <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="nav-container">
+      <a class="logo" href="index.html">
+        <img src="smecorp.png" alt="SME Corp. Malaysia" />
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">&#9776;</button>
+      <nav id="mainNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programmes.html" aria-current="page">Programmes</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="page-banner">
+    <p class="eyebrow">DEVELOPMENT INITIATIVES</p>
+    <h1>Our Programmes</h1>
+    <p>Search, filter, and sort SME Corp. Malaysia funding, rating, training, and market access programmes.</p>
+  </section>
+  <main id="main">
+    <div class="toolbar">
+      <div class="toolbar-row">
+        <input id="progSearch" type="search" placeholder="Search programme name or category..." aria-label="Search programme" />
+        <select id="progSort" aria-label="Sort programmes">
+          <option value="default">Sort: Default</option>
+          <option value="az">Sort: A to Z</option>
+          <option value="za">Sort: Z to A</option>
+          <option value="cat">Sort: By Category</option>
+        </select>
+        <button id="progReset" class="btn btn-ghost" type="button">Reset</button>
+      </div>
+      <div class="filter-pills" id="progPills">
+        <button class="pill active" type="button" data-cat="All">All</button>
+        <button class="pill" type="button" data-cat="Financing Gateway">Financing Gateway</button>
+        <button class="pill" type="button" data-cat="Bumiputera Entrepreneurs">Bumiputera Entrepreneurs</button>
+        <button class="pill" type="button" data-cat="Capacity Building">Capacity Building</button>
+        <button class="pill" type="button" data-cat="Recognition & Award">Recognition &amp; Award</button>
+        <button class="pill" type="button" data-cat="Market Access">Market Access</button>
+        <button class="pill" type="button" data-cat="Diagnostic Tools for Rating">Diagnostic Tools for Rating</button>
+        <button class="pill" type="button" data-cat="Brand Development">Brand Development</button>
+        <button class="pill" type="button" data-cat="Outreach">Outreach</button>
+      </div>
+    </div>
+    <div class="results-meta"><span id="progCount">Showing 20 programmes</span></div>
+    <div class="grid-3" id="programmeCards">
+      <article class="card prog-card" data-category="Diagnostic Tools for Rating" data-title="sme competitiveness rating for enhancement (score)">
+        <div class="card-top"><img src="score.png" alt="SME Competitiveness Rating for Enhancement (SCORE)" onerror="this.remove();this.parentElement.textContent='SCORE'"></div>
+        <div class="card-body">
+          <span class="badge">Diagnostic Tools for Rating</span>
+          <h3>SME Competitiveness Rating for Enhancement (SCORE)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-32-23/score" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Brand Development" data-title="national mark of malaysian brand certification programme">
+        <div class="card-top"><img src="brand.png" alt="National Mark of Malaysian Brand Certification Programme" onerror="this.remove();this.parentElement.textContent='NATIONAL MARK'"></div>
+        <div class="card-body">
+          <span class="badge">Brand Development</span>
+          <h3>National Mark of Malaysian Brand Certification Programme</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-35-24/national-mark-of-malaysia-brand-certification-programme" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Financing Gateway" data-title="dana pemangkin penskalaan pks">
+        <div class="card-top"><img src="dana pemangkin(financing).png" alt="Dana Pemangkin Penskalaan PKS" onerror="this.remove();this.parentElement.textContent='DANA PEMANGKIN'"></div>
+        <div class="card-body">
+          <span class="badge">Financing Gateway</span>
+          <h3>Dana Pemangkin Penskalaan PKS</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-39-08/dana-pemangkin-penskalaan-pks" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Financing Gateway" data-title="program berkat">
+        <div class="card-top"><img src="program berkat.png" alt="Program Berkat" onerror="this.remove();this.parentElement.textContent='BERKAT'"></div>
+        <div class="card-body">
+          <span class="badge">Financing Gateway</span>
+          <h3>Program Berkat</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-39-08/berkat" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Financing Gateway" data-title="business accelerator programme (bap)">
+        <div class="card-top"><img src="bap.png" alt="Business Accelerator Programme (BAP)" onerror="this.remove();this.parentElement.textContent='BAP'"></div>
+        <div class="card-body">
+          <span class="badge">Financing Gateway</span>
+          <h3>Business Accelerator Programme (BAP)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-39-08/business-accelerator-programme-bap" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Financing Gateway" data-title="pks@bursa programme">
+        <div class="card-top"><img src="pks.png" alt="PKS@Bursa Programme" onerror="this.remove();this.parentElement.textContent='PKS@BURSA'"></div>
+        <div class="card-body">
+          <span class="badge">Financing Gateway</span>
+          <h3>PKS@Bursa Programme</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-39-08/pks-bursa" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Financing Gateway" data-title="pks@kses">
+        <div class="card-top"><img src="pks@kses.png" alt="PKS@KSES" onerror="this.remove();this.parentElement.textContent='PKS@KSES'"></div>
+        <div class="card-body">
+          <span class="badge">Financing Gateway</span>
+          <h3>PKS@KSES</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-39-08/pks-bursa" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Financing Gateway" data-title="pkslestari programme">
+        <div class="card-top"><img src="pkslestari.png" alt="PKSLestari Programme" onerror="this.remove();this.parentElement.textContent='PKSLESTARI'"></div>
+        <div class="card-body">
+          <span class="badge">Financing Gateway</span>
+          <h3>PKSLestari Programme</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-39-08/pkslestari" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Financing Gateway" data-title="prestige 2.0 programme">
+        <div class="card-top"><img src="prestige.png" alt="PRESTIGE 2.0 Programme" onerror="this.remove();this.parentElement.textContent='PRESTIGE 2.0'"></div>
+        <div class="card-body">
+          <span class="badge">Financing Gateway</span>
+          <h3>PRESTIGE 2.0 Programme</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-39-08/prestige" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Financing Gateway" data-title="soft financing scheme for smes (sfsme 2.0)">
+        <div class="card-top">SFSME 2.0</div>
+        <div class="card-body">
+          <span class="badge">Financing Gateway</span>
+          <h3>Soft Financing Scheme for SMEs (SFSME 2.0)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-39-08/soft-financing-scheme-for-smes-sfsme-2-0" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Outreach" data-title="pocket talk">
+        <div class="card-top"><img src="pockettalk.png" alt="Pocket Talk" onerror="this.remove();this.parentElement.textContent='POCKET TALK'"></div>
+        <div class="card-body">
+          <span class="badge">Outreach</span>
+          <h3>Pocket Talk</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-44-11/pocket-talk" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Recognition & Award" data-title="enterprise 50 (e50) award">
+        <div class="card-top"><img src="E50.png" alt="Enterprise 50 (E50) Award" onerror="this.remove();this.parentElement.textContent='E50 AWARD'"></div>
+        <div class="card-body">
+          <span class="badge">Recognition & Award</span>
+          <h3>Enterprise 50 (E50) Award</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-49-38/enterprise-50-e50-award" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Recognition & Award" data-title="inclusive business (ib) recognition">
+        <div class="card-top"><img src="IB Recognition.png" alt="Inclusive Business (IB) Recognition" onerror="this.remove();this.parentElement.textContent='IB RECOGNITION'"></div>
+        <div class="card-body">
+          <span class="badge">Recognition & Award</span>
+          <h3>Inclusive Business (IB) Recognition</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-49-38/inclusive-business-ib-recognition" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Capacity Building" data-title="program penskalaan mikro (growbiz)">
+        <div class="card-top"><img src="GrowBiz.png" alt="Program Penskalaan Mikro (GrowBiz)" onerror="this.remove();this.parentElement.textContent='GROWBIZ'"></div>
+        <div class="card-body">
+          <span class="badge">Capacity Building</span>
+          <h3>Program Penskalaan Mikro (GrowBiz)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-53-14/penskalaan-mikro-growbiz" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Capacity Building" data-title="program penskalaan perniagaan inklusif (skala-ib)">
+        <div class="card-top"><img src="SkalaIB.png" alt="Program Penskalaan Perniagaan Inklusif (Skala-IB)" onerror="this.remove();this.parentElement.textContent='SKALA-IB'"></div>
+        <div class="card-body">
+          <span class="badge">Capacity Building</span>
+          <h3>Program Penskalaan Perniagaan Inklusif (Skala-IB)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-09-53-14/penskalaan-perniagaan-inklusif-ib-sup" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Bumiputera Entrepreneurs" data-title="tunas usahawan belia bumiputera (tube)">
+        <div class="card-top"><img src="tube.png" alt="Tunas Usahawan Belia Bumiputera (TUBE)" onerror="this.remove();this.parentElement.textContent='TUBE'"></div>
+        <div class="card-body">
+          <span class="badge">Bumiputera Entrepreneurs</span>
+          <h3>Tunas Usahawan Belia Bumiputera (TUBE)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-10-03-39/tunas-usahawan-belia-bumiputera-tube-programme" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Bumiputera Entrepreneurs" data-title="bumiputera msmes financing initiative (bmfi)">
+        <div class="card-top"><img src="BEEP.png" alt="Bumiputera MSMEs Financing Initiative (BMFI)" onerror="this.remove();this.parentElement.textContent='BMFI'"></div>
+        <div class="card-body">
+          <span class="badge">Bumiputera Entrepreneurs</span>
+          <h3>Bumiputera MSMEs Financing Initiative (BMFI)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-10-03-39/bumiputera-msmes-financing-initiative-bmfi" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Bumiputera Entrepreneurs" data-title="bumiputera rapid acceleration & value enhancement (brave)">
+        <div class="card-top">BRAVE</div>
+        <div class="card-body">
+          <span class="badge">Bumiputera Entrepreneurs</span>
+          <h3>Bumiputera Rapid Acceleration & Value Enhancement (BRAVE)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-10-03-39/bumiputera-rapid-acceleration-value-enhancement-brave-programme" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Market Access" data-title="smes export enhancement programme">
+        <div class="card-top"><img src="sme export.png" alt="SMEs Export Enhancement Programme" onerror="this.remove();this.parentElement.textContent='EXPORT'"></div>
+        <div class="card-body">
+          <span class="badge">Market Access</span>
+          <h3>SMEs Export Enhancement Programme</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-10-06-32/smes-export-enhancement-programme" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+      <article class="card prog-card" data-category="Market Access" data-title="glocal linkage sme programme (glosmep)">
+        <div class="card-top"><img src="glosmep.png" alt="Glocal Linkage SME Programme (GLOSMEP)" onerror="this.remove();this.parentElement.textContent='GLOSMEP'"></div>
+        <div class="card-body">
+          <span class="badge">Market Access</span>
+          <h3>Glocal Linkage SME Programme (GLOSMEP)</h3>
+          <a class="btn btn-dark" href="https://smecorp.gov.my/index.php/en/programmes1/2015-12-21-10-06-32/market-access-and-supply-chain" target="_blank" rel="noopener">View Details &rarr;</a>
+        </div>
+      </article>
+    </div>
+    <div id="noResults" class="empty-state" style="display:none;">No programmes matched your filter. Click <strong>Reset</strong> to view all programmes.</div>
+  </main>
+  <footer>
+    <p>Student project for IMD318. This is not the official SME Corp. Malaysia website.</p>
+    <p><a href="https://smecorp.gov.my" target="_blank" rel="noopener">Visit the official SME Corp. Malaysia website</a></p>
+  </footer>
+  <script>
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('mainNav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  }
+});
+
+const grid = document.getElementById('programmeCards');
+const cards = Array.from(grid.querySelectorAll('.prog-card'));
+const searchInput = document.getElementById('progSearch');
+const sortSelect = document.getElementById('progSort');
+const resetBtn = document.getElementById('progReset');
+const pills = document.querySelectorAll('#progPills .pill');
+const countEl = document.getElementById('progCount');
+const emptyEl = document.getElementById('noResults');
+let activeCat = 'All';
+
+function updateProgrammes() {
+  const q = searchInput.value.trim().toLowerCase();
+  const sort = sortSelect.value;
+  let ordered = [...cards];
+  if (sort === 'az') ordered.sort((a,b) => a.dataset.title.localeCompare(b.dataset.title));
+  if (sort === 'za') ordered.sort((a,b) => b.dataset.title.localeCompare(a.dataset.title));
+  if (sort === 'cat') ordered.sort((a,b) => a.dataset.category.localeCompare(b.dataset.category));
+  ordered.forEach(c => grid.appendChild(c));
+
+  let visible = 0;
+  ordered.forEach(c => {
+    const matchCat = activeCat === 'All' || c.dataset.category === activeCat;
+    const matchQ = c.textContent.toLowerCase().includes(q);
+    const show = matchCat && matchQ;
+    c.style.display = show ? 'flex' : 'none';
+    if (show) visible++;
+  });
+  countEl.textContent = `Showing ${visible} of ${cards.length} programmes`;
+  emptyEl.style.display = visible === 0 ? 'block' : 'none';
+}
+
+pills.forEach(p => p.addEventListener('click', () => {
+  pills.forEach(b => b.classList.remove('active'));
+  p.classList.add('active');
+  activeCat = p.dataset.cat;
+  updateProgrammes();
+}));
+searchInput.addEventListener('input', updateProgrammes);
+sortSelect.addEventListener('change', updateProgrammes);
+resetBtn.addEventListener('click', () => {
+  searchInput.value = '';
+  sortSelect.value = 'default';
+  activeCat = 'All';
+  pills.forEach((b,i) => b.classList.toggle('active', i === 0));
+  updateProgrammes();
+});
+</script>
+</body>
+</html>
