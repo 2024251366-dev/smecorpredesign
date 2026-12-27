@@ -4,14 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>News Article | SME Corp. Malaysia</title>
-  </head>
-<link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="nav-container">
-     <a class="logo" href="index.html">
-  <img src="smecorp.png" alt="SME Corp. Malaysia" />
-</a>
+      <a class="logo" href="index.html">
+        <img src="smecorp.png" alt="SME Corp. Malaysia" />
+      </a>
       <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">&#9776;</button>
       <nav id="mainNav" aria-label="Main">
         <ul>
@@ -26,55 +27,151 @@
       </nav>
     </div>
   </header>
+
   <section class="page-banner">
     <p class="eyebrow">NEWS ARTICLE</p>
     <h1>SME Corp. News</h1>
   </section>
+
   <main id="main">
     <article class="card">
-      <span class="badge" id="article-date"></span>
+      <div class="article-meta">
+        <span class="badge" id="article-badge">News</span>
+        <span class="badge" id="article-date"></span>
+      </div>
       <h2 id="article-title" style="font-size:1.75rem; color:var(--bg-navy);">Loading article...</h2>
-      <p style="background:#F4F7FB; border-left:4px solid var(--sme-blue); padding:1.15rem; border-radius:8px; color:var(--text-muted);">The original full article content has not yet been added to this student redesign project.</p>
+      <div id="article-body" style="background:#F4F7FB; border-left:4px solid var(--sme-blue); padding:1.15rem; border-radius:8px; color:var(--text-muted);">
+        The original full article content has not yet been added to this student redesign project.
+      </div>
       <a href="news.html" class="btn">&larr; Back to News</a>
     </article>
   </main>
+
   <footer>
     <p>Student project for IMD318. This is not the official SME Corp. Malaysia website.</p>
     <p><a href="https://smecorp.gov.my" target="_blank" rel="noopener">Visit the official SME Corp. Malaysia website</a></p>
   </footer>
-  <script>
-document.addEventListener('DOMContentLoaded', () => {
-  const btn = document.getElementById('menuBtn');
-  const nav = document.getElementById('mainNav');
-  if (btn && nav) {
-    btn.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open);
-    });
-  }
-});
 
-const articles = {
-  "tube-sarawak": { title: "Peserta TUBE Sarawak jana lebih RM13 juta jualan terkumpul sejak 2014", date: "21 May 2025" },
-  "geran-belia-sarawak": { title: "RM15,000 geran permulaan galak belia bumiputera Sarawak ceburi keusahawanan", date: "21 May 2025" },
-  "hab-pmks": { title: "Hab PMKS mudahkan urusan usahawan", date: "05 May 2025" },
-  "sme-venture-asean": { title: "SME Venture@ASEAN 2025: SME Corp sasar potensi jualan RM300 juta", date: "18 February 2025" },
-  "program-pmks-2024": { title: "Semua 325 program keusahawanan pembangunan PMKS 2024 dilaporkan", date: "14 February 2025" },
-  "beep-grants": { title: "222 Bumiputera MSMEs benefit from RM34.44 mil in BEEP grants up to December — MECD", date: "13 February 2025" },
-  "national-mark-dyob": { title: "DYOB, Website National Mark of Malaysian Brand Dilancar Perkukuh Jenama PMKS", date: "11 December 2024" },
-  "ewon-dyob": { title: "Ewon lancar buku DYOB, laman sesawang National Mark of Malaysian Brand perkukuh jenama PMKS", date: "11 December 2024" }
-};
-const id = new URLSearchParams(window.location.search).get("id");
-const tEl = document.getElementById("article-title");
-const dEl = document.getElementById("article-date");
-if (articles[id]) {
-  tEl.textContent = articles[id].title;
-  dEl.textContent = articles[id].date;
-  document.title = articles[id].title + " | SME Corp. Malaysia";
-} else {
-  tEl.textContent = "Article Not Found";
-  dEl.style.display = "none";
-}
-</script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const btn = document.getElementById('menuBtn');
+      const nav = document.getElementById('mainNav');
+      if (btn && nav) {
+        btn.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open);
+        });
+      }
+    });
+
+    const articles = {
+      "tube-sarawak": {
+        type: "News",
+        badgeClass: "",
+        title: "Peserta TUBE Sarawak jana lebih RM13 juta jualan terkumpul sejak 2014",
+        date: "21 May 2025",
+        summary: "Ringkasan penuh artikel belum dimasukkan dalam projek latihan ini. Sila rujuk portal rasmi SME Corp. Malaysia untuk laporan penuh."
+      },
+      "geran-belia-sarawak": {
+        type: "News",
+        badgeClass: "",
+        title: "RM15,000 geran permulaan galak belia bumiputera Sarawak ceburi keusahawanan",
+        date: "21 May 2025",
+        summary: "Ringkasan penuh artikel belum dimasukkan dalam projek latihan ini."
+      },
+      "hab-pmks": {
+        type: "News",
+        badgeClass: "",
+        title: "Hab PMKS mudahkan urusan usahawan",
+        date: "05 May 2025",
+        summary: "Ringkasan penuh artikel belum dimasukkan dalam projek latihan ini."
+      },
+      "sme-venture-asean": {
+        type: "News",
+        badgeClass: "",
+        title: "SME Venture@ASEAN 2025: SME Corp sasar potensi jualan RM300 juta",
+        date: "18 February 2025",
+        summary: "Ringkasan penuh artikel belum dimasukkan dalam projek latihan ini."
+      },
+      "program-pmks-2024": {
+        type: "News",
+        badgeClass: "",
+        title: "Semua 325 program keusahawanan pembangunan PMKS 2024 dilaporkan",
+        date: "14 February 2025",
+        summary: "Ringkasan penuh artikel belum dimasukkan dalam projek latihan ini."
+      },
+      "beep-grants": {
+        type: "News",
+        badgeClass: "",
+        title: "222 Bumiputera MSMEs benefit from RM34.44 mil in BEEP grants up to December — MECD",
+        date: "13 February 2025",
+        summary: "Full article content has not yet been added to this student redesign project."
+      },
+      "national-mark-dyob": {
+        type: "News",
+        badgeClass: "",
+        title: "DYOB, Website National Mark of Malaysian Brand Dilancar Perkukuh Jenama PMKS",
+        date: "11 December 2024",
+        summary: "Ringkasan penuh artikel belum dimasukkan dalam projek latihan ini."
+      },
+      "ewon-dyob": {
+        type: "News",
+        badgeClass: "",
+        title: "Ewon lancar buku DYOB, laman sesawang National Mark of Malaysian Brand perkukuh jenama PMKS",
+        date: "11 December 2024",
+        summary: "Ringkasan penuh artikel belum dimasukkan dalam projek latihan ini."
+      },
+      "go-ecommerce": {
+        type: "Announcement",
+        badgeClass: "badge-gold",
+        title: "Go eCommerce",
+        date: "04 January 2021",
+        summary: "Pengumuman berkaitan inisiatif Go eCommerce. Hubungi pihak SME Corp. Malaysia melalui halaman Contact untuk maklumat lanjut."
+      },
+      "office-rental": {
+        type: "Announcement",
+        badgeClass: "badge-gold",
+        title: "Office space available for rental",
+        date: "01 January 2021",
+        summary: "Announcement regarding available office space rental. Please refer to the Contact page for inquiries."
+      },
+      "ms-office-365": {
+        type: "Announcement",
+        badgeClass: "badge-gold",
+        title: "Peluang untuk Tingkatkan Produktiviti Perniagaan Melalui Microsoft Office 365 Business Premium",
+        date: "07 December 2017",
+        summary: "Arkib pengumuman terdahulu. Rujuk saluran rasmi untuk status terkini."
+      },
+      "no-agents-notice": {
+        type: "Important Notice",
+        badgeClass: "badge-pink",
+        title: "SME Corp. Malaysia has NEVER appointed any agents on behalf of SME Corp. Malaysia",
+        date: "07 August 2017",
+        summary: "Notis penting: berhati-hati dengan pihak ketiga yang mendakwa sebagai ejen rasmi. Semak bahagian FAQ untuk panduan keselamatan."
+      }
+    };
+
+    const id = new URLSearchParams(window.location.search).get("id");
+    const badgeEl = document.getElementById("article-badge");
+    const dateEl = document.getElementById("article-date");
+    const titleEl = document.getElementById("article-title");
+    const bodyEl = document.getElementById("article-body");
+
+    const item = id && Object.prototype.hasOwnProperty.call(articles, id) ? articles[id] : null;
+
+    if (item) {
+      titleEl.textContent = item.title;
+      dateEl.textContent = item.date;
+      badgeEl.textContent = item.type;
+      badgeEl.className = item.badgeClass ? `badge ${item.badgeClass}` : "badge";
+      bodyEl.textContent = item.summary;
+      document.title = `${item.title} | SME Corp. Malaysia`;
+    } else {
+      titleEl.textContent = "Article Not Found";
+      dateEl.style.display = "none";
+      badgeEl.style.display = "none";
+      bodyEl.textContent = "Artikel yang diminta tidak ditemui atau pautan tidak sah.";
+    }
+  </script>
 </body>
 </html>
