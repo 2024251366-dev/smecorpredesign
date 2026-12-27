@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>News &amp; Updates | SME Corp. Malaysia</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
+  <title>News & Updates | SME Corp. Malaysia</title>
+  </head>
+<link rel="stylesheet" href="style.css" />
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
@@ -27,13 +27,11 @@
       </nav>
     </div>
   </header>
-
   <section class="page-banner">
     <p class="eyebrow">LATEST UPDATES</p>
     <h1>News &amp; Announcements</h1>
     <p>Filter updates by keyword, year, or content type.</p>
   </section>
-
   <main id="main">
     <div class="toolbar">
       <div class="toolbar-row">
@@ -53,9 +51,7 @@
         <button class="pill" data-year="2017">2017</button>
       </div>
     </div>
-
     <div class="results-meta"><span id="newsCount">Showing 12 updates</span></div>
-
     <div class="grid-2" id="newsList">
       <article class="card news-card" data-year="2025" data-type="News"><div class="news-date">21 MAY<br>2025</div><div><span class="badge">News</span><h3><a href="newsdetail.html?id=tube-sarawak">Peserta TUBE Sarawak jana lebih RM13 juta jualan terkumpul sejak 2014</a></h3></div></article>
       <article class="card news-card" data-year="2025" data-type="News"><div class="news-date">21 MAY<br>2025</div><div><span class="badge">News</span><h3><a href="newsdetail.html?id=geran-belia-sarawak">RM15,000 geran permulaan galak belia bumiputera Sarawak ceburi keusahawanan</a></h3></div></article>
@@ -65,72 +61,65 @@
       <article class="card news-card" data-year="2025" data-type="News"><div class="news-date">13 FEB<br>2025</div><div><span class="badge">News</span><h3><a href="newsdetail.html?id=beep-grants">222 Bumiputera MSMEs benefit from RM34.44 mil in BEEP grants up to December — MECD</a></h3></div></article>
       <article class="card news-card" data-year="2024" data-type="News"><div class="news-date">11 DEC<br>2024</div><div><span class="badge">News</span><h3><a href="newsdetail.html?id=national-mark-dyob">DYOB, Website National Mark of Malaysian Brand Dilancar Perkukuh Jenama PMKS</a></h3></div></article>
       <article class="card news-card" data-year="2024" data-type="News"><div class="news-date">11 DEC<br>2024</div><div><span class="badge">News</span><h3><a href="newsdetail.html?id=ewon-dyob">Ewon lancar buku DYOB, laman sesawang National Mark of Malaysian Brand perkukuh jenama PMKS</a></h3></div></article>
-      <article class="card news-card" data-year="2021" data-type="Announcement"><div class="news-date">04 JAN<br>2021</div><div><span class="badge badge-gold">Announcement</span><h3><a href="newsdetail.html?id=go-ecommerce">Go eCommerce</a></h3></div></article>
-      <article class="card news-card" data-year="2021" data-type="Announcement"><div class="news-date">01 JAN<br>2021</div><div><span class="badge badge-gold">Announcement</span><h3><a href="newsdetail.html?id=office-rental">Office space available for rental</a></h3></div></article>
-      <article class="card news-card" data-year="2017" data-type="Announcement"><div class="news-date">07 DEC<br>2017</div><div><span class="badge badge-gold">Announcement</span><h3><a href="newsdetail.html?id=ms-office-365">Peluang untuk Tingkatkan Produktiviti Perniagaan Melalui Microsoft Office 365 Business Premium</a></h3></div></article>
-      <article class="card news-card" data-year="2017" data-type="Announcement"><div class="news-date">07 AUG<br>2017</div><div><span class="badge badge-pink">Important Notice</span><h3><a href="newsdetail.html?id=no-agents-notice">SME Corp. Malaysia has NEVER appointed any agents on behalf of SME Corp. Malaysia</a></h3></div></article>
+      <article class="card news-card" data-year="2021" data-type="Announcement"><div class="news-date">04 JAN<br>2021</div><div><span class="badge badge-gold">Announcement</span><h3><a href="contact.html">Go eCommerce</a></h3></div></article>
+      <article class="card news-card" data-year="2021" data-type="Announcement"><div class="news-date">01 JAN<br>2021</div><div><span class="badge badge-gold">Announcement</span><h3><a href="contact.html">Office space available for rental</a></h3></div></article>
+      <article class="card news-card" data-year="2017" data-type="Announcement"><div class="news-date">07 DEC<br>2017</div><div><span class="badge badge-gold">Announcement</span><h3><a href="contact.html">Peluang untuk Tingkatkan Produktiviti Perniagaan Melalui Microsoft Office 365 Business Premium</a></h3></div></article>
+      <article class="card news-card" data-year="2017" data-type="Announcement"><div class="news-date">07 AUG<br>2017</div><div><span class="badge badge-pink">Important Notice</span><h3><a href="faq.html">SME Corp. Malaysia has NEVER appointed any agents on behalf of SME Corp. Malaysia</a></h3></div></article>
     </div>
     <div id="newsEmpty" class="empty-state" style="display:none;">No news or announcements matched your filter.</div>
   </main>
-
   <footer>
     <p>Student project for IMD318. This is not the official SME Corp. Malaysia website.</p>
     <p><a href="https://smecorp.gov.my" target="_blank" rel="noopener">Visit the official SME Corp. Malaysia website</a></p>
   </footer>
-
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const btn = document.getElementById('menuBtn');
-      const nav = document.getElementById('mainNav');
-      if (btn && nav) {
-        btn.addEventListener('click', () => {
-          const open = nav.classList.toggle('open');
-          btn.setAttribute('aria-expanded', open);
-        });
-      }
+document.addEventListener('DOMContentLoaded', () => {
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('mainNav');
+  if (btn && nav) {
+    btn.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
     });
+  }
+});
 
-    const nSearch = document.getElementById('newsSearch');
-    const nType = document.getElementById('newsType');
-    const nReset = document.getElementById('newsReset');
-    const yPills = document.querySelectorAll('#yearPills .pill');
-    const nCards = Array.from(document.querySelectorAll('#newsList .news-card'));
-    const nCount = document.getElementById('newsCount');
-    const nEmpty = document.getElementById('newsEmpty');
-    let activeYear = 'All';
+const nSearch = document.getElementById('newsSearch');
+const nType = document.getElementById('newsType');
+const nReset = document.getElementById('newsReset');
+const yPills = document.querySelectorAll('#yearPills .pill');
+const nCards = Array.from(document.querySelectorAll('#newsList .news-card'));
+const nCount = document.getElementById('newsCount');
+const nEmpty = document.getElementById('newsEmpty');
+let activeYear = 'All';
 
-    function updateNews() {
-      const q = nSearch.value.trim().toLowerCase();
-      const t = nType.value;
-      let visible = 0;
-      nCards.forEach(c => {
-        const show = (activeYear === 'All' || c.dataset.year === activeYear) &&
-                     (t === 'All' || c.dataset.type === t) &&
-                     c.textContent.toLowerCase().includes(q);
-        c.style.display = show ? 'flex' : 'none';
-        if (show) visible++;
-      });
-      nCount.textContent = `Showing ${visible} of ${nCards.length} updates`;
-      nEmpty.style.display = visible === 0 ? 'block' : 'none';
-    }
-
-    yPills.forEach(p => p.addEventListener('click', () => {
-      yPills.forEach(b => b.classList.remove('active'));
-      p.classList.add('active');
-      activeYear = p.dataset.year;
-      updateNews();
-    }));
-
-    nSearch.addEventListener('input', updateNews);
-    nType.addEventListener('change', updateNews);
-
-    nReset.addEventListener('click', () => {
-      nSearch.value = '';
-      nType.value = 'All';
-      activeYear = 'All';
-      yPills.forEach((b, i) => b.classList.toggle('active', i === 0));
-      updateNews();
-    });
-  </script>
+function updateNews() {
+  const q = nSearch.value.trim().toLowerCase();
+  const t = nType.value;
+  let visible = 0;
+  nCards.forEach(c => {
+    const show = (activeYear === 'All' || c.dataset.year === activeYear) &&
+                 (t === 'All' || c.dataset.type === t) &&
+                 c.textContent.toLowerCase().includes(q);
+    c.style.display = show ? 'flex' : 'none';
+    if (show) visible++;
+  });
+  nCount.textContent = `Showing ${visible} of ${nCards.length} updates`;
+  nEmpty.style.display = visible === 0 ? 'block' : 'none';
+}
+yPills.forEach(p => p.addEventListener('click', () => {
+  yPills.forEach(b => b.classList.remove('active'));
+  p.classList.add('active');
+  activeYear = p.dataset.year;
+  updateNews();
+}));
+nSearch.addEventListener('input', updateNews);
+nType.addEventListener('change', updateNews);
+nReset.addEventListener('click', () => {
+  nSearch.value = ''; nType.value = 'All'; activeYear = 'All';
+  yPills.forEach((b,i) => b.classList.toggle('active', i === 0));
+  updateNews();
+});
+</script>
 </body>
 </html>
